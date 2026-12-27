@@ -1,0 +1,72 @@
+{
+  "version": "0.2.1",
+  "base_version": "0.2.0",
+  "base_version_doi": "10.5281/zenodo.24422190",
+  "base_archive_sha256": "1453196e661e5d20b1021c0a3a10bdc3b3dc532b562b492fd53d4518b7109baf",
+  "concept_doi": "10.5281/zenodo.24421049",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI inspection of the listed image regions with prior proposals visible. No new whole-volume review, human verification or expert review.",
+  "position_convention": "Zero-based Unicode codepoint spans in the full JSON text string, end excluded. JSON arrays are zero-based. Unprefixed and result_ fields give previous and current positions respectively. Each bbox is an approximate column region [left,top,right,bottom] in pixels from the top left at image_size. image_sha256 refers to the inspected page raster. base_image_sha256 identifies the corresponding scan in the previous edition. Renditions of the same page can have different hashes.",
+  "entries": [
+    {
+      "id": "E01",
+      "unit": "002l07",
+      "json_path": "pages[1].surfaces[1].units[6].text",
+      "start": 23,
+      "end": 24,
+      "before": "賁",
+      "after": "賓",
+      "result_unit": "002l07",
+      "result_json_path": "pages[1].surfaces[1].units[6].text",
+      "result_start": 23,
+      "result_end": 24,
+      "candidate": "賓",
+      "decision": "採改",
+      "reason": "「國」下字有宀、斜筆和下部貝形，暫錄「賓」，人名待核。",
+      "source_image": "https://jsg.aks.ac.kr/jsgimg/data/images/2017/06/20/dzi/20170620051630447.xml",
+      "image_sha256": "6e08c33474392a710a94ebe374458fa2d1d3c952f1cd47c8ff0eef69cd6ae6a6",
+      "base_image_sha256": "437afa2fe5993d7d288b5110101b2b2105f06e1a6724427b7ae3951c1561e826",
+      "image_size": [
+        3208,
+        2490
+      ],
+      "bbox": [
+        821,
+        321,
+        920,
+        2232
+      ]
+    }
+  ],
+  "retained": [
+    {
+      "id": "E02",
+      "unit": "008l13",
+      "json_path": "pages[7].surfaces[1].units[12].text",
+      "start": 3,
+      "end": 4,
+      "before": "坐",
+      "after": "坐",
+      "result_unit": "008l13",
+      "result_json_path": "pages[7].surfaces[1].units[12].text",
+      "result_start": 3,
+      "result_end": 4,
+      "candidate": "生",
+      "decision": "保留",
+      "reason": "「同」下字頂部左右均有折筆，下方見土形，未能確認生字的長橫，保留「坐」。",
+      "source_image": "https://jsg.aks.ac.kr/jsgimg/data/images/2017/06/20/dzi/20170620051821270.xml",
+      "image_sha256": "912f476c89bca686d2ce2d8ad1e07894655fb0aaf5a27732ce9af2fc8a682d59",
+      "base_image_sha256": "b86abf5d5df2639083ff32457ce4b2c91f585b762f888934c221209d5b376630",
+      "image_size": [
+        3208,
+        2497
+      ],
+      "bbox": [
+        244,
+        317,
+        342,
+        2243
+      ]
+    }
+  ]
+}
